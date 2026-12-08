@@ -1,0 +1,10 @@
+{
+  "name": "chongqing-travel-open-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Open JSON/CSV dataset of verified Chongqing landmarks, 2026 visa-free transit rules, and bilingual taxi cards.",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  }
+}

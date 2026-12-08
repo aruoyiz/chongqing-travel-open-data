@@ -1,0 +1,143 @@
+{
+  "note": "Bilingual Chinese/English taxi address cards with WGS-84 pin references and Amap links. Entrance labels resolve exact floors and gates for multi-level Chongqing streets.",
+  "driverPhrases": [
+    {
+      "zh": "请打表",
+      "en": "Please use the meter"
+    },
+    {
+      "zh": "请在这里停",
+      "en": "Please stop here"
+    },
+    {
+      "zh": "请开到出发层",
+      "en": "Airport departures level"
+    },
+    {
+      "zh": "谢谢师傅",
+      "en": "Thank you, driver"
+    }
+  ],
+  "cards": [
+    {
+      "id": "chongqing-1949-theatre",
+      "nameEn": "Chongqing 1949 Grand Theatre (next to Ciqikou)",
+      "nameZh": "重庆1949大剧院（磁器口）",
+      "label": "Theatre entrance",
+      "addressZh": "重庆市沙坪坝区磁器口街道金碧正街999号",
+      "entranceNoteZh": "沙坪坝磁器口旁的重庆1949大剧院，不是江北嘴重庆大剧院。",
+      "entranceNoteEn": "Next to Ciqikou in Shapingba (8–10 min walk from Line 1 Exit 1). Do not confuse with Chongqing Grand Theatre in Jiangbei.",
+      "amapUrl": "https://surl.amap.com/8IxWaJ4F2PV"
+    },
+    {
+      "id": "chongqing-jiangbei-airport",
+      "nameEn": "Chongqing Jiangbei Airport",
+      "nameZh": "重庆江北国际机场",
+      "label": null,
+      "addressZh": "重庆市渝北区渝航大道，T3A航站楼4层（国际、港澳台出发）",
+      "entranceNoteZh": null,
+      "entranceNoteEn": null,
+      "amapUrl": "https://surl.amap.com/1UtnEj02wggg"
+    },
+    {
+      "id": "ciqikou-main-gate",
+      "nameEn": "Ciqikou Ancient Town, main gate",
+      "nameZh": "磁器口古镇（正门）",
+      "label": "Main gate",
+      "addressZh": "重庆市沙坪坝区磁南街1号",
+      "entranceNoteZh": "磁器口古镇正门（清水门），磁南街1号。",
+      "entranceNoteEn": "The main gate, Qingshui Gate (清水门), at the top of the main street. Metro exit 1 is 3–5 minutes away.",
+      "amapUrl": "https://surl.amap.com/1UbzbftAa6zU"
+    },
+    {
+      "id": "dazu-baodingshan",
+      "nameEn": "Dazu Rock Carvings, Baodingshan visitor centre",
+      "nameZh": "大足石刻宝顶山景区游客中心",
+      "label": "Baodingshan",
+      "addressZh": "重庆市大足区宝棠路",
+      "entranceNoteZh": "宝顶山景区游客中心，先在这里买票、检票。",
+      "entranceNoteEn": "The Baodingshan visitor centre, where you buy and show your ticket before the carvings. Ticket checks stop at 16:10.",
+      "amapUrl": "https://surl.amap.com/gwmXdquA54o"
+    },
+    {
+      "id": "dazu-beishan",
+      "nameEn": "Dazu Rock Carvings, Beishan",
+      "nameZh": "大足石刻北山石刻",
+      "label": "Beishan",
+      "addressZh": "重庆市大足区大足石刻名胜风景区北山石刻",
+      "entranceNoteZh": "北山石刻景区入口。",
+      "entranceNoteEn": "The Beishan entrance, on the hill just north of Dazu town.",
+      "amapUrl": "https://surl.amap.com/gy9RSbsq7DC"
+    },
+    {
+      "id": "hongyadong-cangbai-road",
+      "nameEn": "Hongyadong, 11F top entrance, Cangbai Road",
+      "nameZh": "洪崖洞（沧白路入口，11楼）",
+      "label": "11F Top Entrance",
+      "addressZh": "重庆市渝中区沧白路",
+      "entranceNoteZh": "沧白路11楼入口（1、3、4、5号门），城市阳台、洪崖洞大酒店旁。请在沧白路边停车。",
+      "entranceNoteEn": "Gates 1, 3, 4 and 5 on Cangbai Road, beside the City Balcony and the Hongyadong Hotel. Level with the street: the easy entrance with luggage.",
+      "amapUrl": "https://surl.amap.com/1U33rDs21f7ch"
+    },
+    {
+      "id": "hongyadong-jiabin-road",
+      "nameEn": "Hongyadong, 1F bottom entrance, Jiabin Road",
+      "nameZh": "洪崖洞（嘉滨路入口，1楼）",
+      "label": "1F Bottom Entrance",
+      "addressZh": "重庆市渝中区嘉滨路",
+      "entranceNoteZh": "嘉滨路1楼7号门、2楼8号门，洪崖滴翠瀑布旁。节假日嘉滨路常交通管制，进不去请改去沧白路入口。",
+      "entranceNoteEn": "Gate 7 on the 1st floor and gate 8 on the 2nd, by the waterfall. On public holidays the road is often closed to traffic; go to the top entrance instead.",
+      "amapUrl": "https://surl.amap.com/1TM6eKzYp9az"
+    },
+    {
+      "id": "jiefangbei",
+      "nameEn": "Jiefangbei (Liberation Monument)",
+      "nameZh": "解放碑",
+      "label": null,
+      "addressZh": "重庆市渝中区邹容路133号（人民解放纪念碑）",
+      "entranceNoteZh": "解放碑步行街，请在附近路口停车。",
+      "entranceNoteEn": "The Liberation Monument stands in a pedestrian square, so cars stop at the streets around it.",
+      "amapUrl": "https://surl.amap.com/1Uxxi5BQ1pf1r"
+    },
+    {
+      "id": "kuixinglou",
+      "nameEn": "Kuixinglou viewing platform (1F = 22F plaza)",
+      "nameZh": "魁星楼（临江门观景平台）",
+      "label": "Linjiangmen sky plaza",
+      "addressZh": "重庆市渝中区临江门大唐广场17号",
+      "entranceNoteZh": "临江门大唐广场17号，1楼广场就是对面楼的22楼观景平台。",
+      "entranceNoteEn": "Datang Plaza 17, Linjiangmen (Line 2 Exit 2). The street-level plaza sits 22 floors above the lower road.",
+      "amapUrl": "https://surl.amap.com/3RIq2Kqq4vC"
+    },
+    {
+      "id": "liziba-station",
+      "nameEn": "Liziba Station viewing platform",
+      "nameZh": "李子坝轻轨站（观景平台）",
+      "label": "Viewing platform",
+      "addressZh": "重庆市渝中区李子坝正街",
+      "entranceNoteZh": "李子坝轻轨站1号口（大楼1楼，李子坝正街），观景平台步行1–2分钟。",
+      "entranceNoteEn": "Exit 1, on the ground floor of the station building on Liziba Main Street. The viewing platform is 1–2 minutes away.",
+      "amapUrl": "https://surl.amap.com/1U18Oe4u1s6SY"
+    },
+    {
+      "id": "wulong-furong-cave",
+      "nameEn": "Furong Cave",
+      "nameZh": "芙蓉洞",
+      "label": "Furong Cave",
+      "addressZh": "重庆市武隆区江口镇芙蓉路88号",
+      "entranceNoteZh": "芙蓉洞游客中心，乘索道进洞。",
+      "entranceNoteEn": "Furong Cave's own visitor centre, on the Furong River. A cableway takes you up to the cave.",
+      "amapUrl": "https://surl.amap.com/gyIvKL47c98"
+    },
+    {
+      "id": "wulong-karst-visitor-centre",
+      "nameEn": "Wulong Karst, Xiannüshan visitor centre",
+      "nameZh": "天生三桥游客接待中心",
+      "label": "Visitor centre",
+      "addressZh": "重庆市武隆区仙女山街道银杏大道32号",
+      "entranceNoteZh": "仙女山街道游客中心，负二楼乘中转车去天生三桥、龙水峡地缝。",
+      "entranceNoteEn": "The Xiannüshan visitor centre: park here and take the park bus from level B2 to the Three Natural Bridges and Longshuixia.",
+      "amapUrl": "https://surl.amap.com/1Gh27yE238gi"
+    }
+  ]
+}

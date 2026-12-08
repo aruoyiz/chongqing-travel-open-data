@@ -1,0 +1,233 @@
+[
+  {
+    "id": "chongqing-1949-theatre",
+    "nameEn": "Chongqing 1949 Grand Theatre (next to Ciqikou)",
+    "nameZh": "重庆1949大剧院（磁器口）",
+    "label": "Theatre entrance",
+    "addressZh": "重庆市沙坪坝区磁器口街道金碧正街999号",
+    "alternateNames": [
+      "Chongqing 1949 Show",
+      "重庆1949",
+      "重庆·1949"
+    ],
+    "lat": 29.583829,
+    "lng": 106.442769,
+    "metroLine": "1",
+    "metroStation": "Ciqikou",
+    "metroExit": "1",
+    "entranceNoteEn": "Next to Ciqikou in Shapingba (8–10 min walk from Line 1 Exit 1). Do not confuse with Chongqing Grand Theatre in Jiangbei.",
+    "amapUrl": "https://surl.amap.com/8IxWaJ4F2PV"
+  },
+  {
+    "id": "chongqing-jiangbei-airport",
+    "nameEn": "Chongqing Jiangbei Airport",
+    "nameZh": "重庆江北国际机场",
+    "label": null,
+    "addressZh": "重庆市渝北区渝航大道，T3A航站楼4层（国际、港澳台出发）",
+    "alternateNames": [
+      "CKG",
+      "江北机场"
+    ],
+    "lat": 29.711545,
+    "lng": 106.652336,
+    "metroLine": null,
+    "metroStation": null,
+    "metroExit": null,
+    "entranceNoteEn": null,
+    "amapUrl": "https://surl.amap.com/1UtnEj02wggg"
+  },
+  {
+    "id": "ciqikou-main-gate",
+    "nameEn": "Ciqikou Ancient Town, main gate",
+    "nameZh": "磁器口古镇（正门）",
+    "label": "Main gate",
+    "addressZh": "重庆市沙坪坝区磁南街1号",
+    "alternateNames": [
+      "Ci Qi Kou",
+      "Ciqikou Old Town",
+      "磁器口"
+    ],
+    "lat": 29.584147,
+    "lng": 106.449131,
+    "metroLine": "1",
+    "metroStation": "Ciqikou",
+    "metroExit": "1",
+    "entranceNoteEn": "The main gate, Qingshui Gate (清水门), at the top of the main street. Metro exit 1 is 3–5 minutes away.",
+    "amapUrl": "https://surl.amap.com/1UbzbftAa6zU"
+  },
+  {
+    "id": "dazu-baodingshan",
+    "nameEn": "Dazu Rock Carvings, Baodingshan visitor centre",
+    "nameZh": "大足石刻宝顶山景区游客中心",
+    "label": "Baodingshan",
+    "addressZh": "重庆市大足区宝棠路",
+    "alternateNames": [
+      "Dazu Rock Carvings",
+      "Dazu Stone Carvings",
+      "Dazu Caves",
+      "大足石刻",
+      "Baodingshan",
+      "宝顶山"
+    ],
+    "lat": 29.749307,
+    "lng": 105.76657,
+    "metroLine": null,
+    "metroStation": null,
+    "metroExit": null,
+    "entranceNoteEn": "The Baodingshan visitor centre, where you buy and show your ticket before the carvings. Ticket checks stop at 16:10.",
+    "amapUrl": "https://surl.amap.com/gwmXdquA54o"
+  },
+  {
+    "id": "dazu-beishan",
+    "nameEn": "Dazu Rock Carvings, Beishan",
+    "nameZh": "大足石刻北山石刻",
+    "label": "Beishan",
+    "addressZh": "重庆市大足区大足石刻名胜风景区北山石刻",
+    "alternateNames": [
+      "Beishan",
+      "北山"
+    ],
+    "lat": 29.715666,
+    "lng": 105.706453,
+    "metroLine": null,
+    "metroStation": null,
+    "metroExit": null,
+    "entranceNoteEn": "The Beishan entrance, on the hill just north of Dazu town.",
+    "amapUrl": "https://surl.amap.com/gy9RSbsq7DC"
+  },
+  {
+    "id": "hongyadong-cangbai-road",
+    "nameEn": "Hongyadong, 11F top entrance, Cangbai Road",
+    "nameZh": "洪崖洞（沧白路入口，11楼）",
+    "label": "11F Top Entrance",
+    "addressZh": "重庆市渝中区沧白路",
+    "alternateNames": [
+      "Hongya Dong",
+      "Hongya Cave",
+      "洪崖洞"
+    ],
+    "lat": 29.564913,
+    "lng": 106.575511,
+    "metroLine": "1/6",
+    "metroStation": "Xiaoshizi",
+    "metroExit": "9",
+    "entranceNoteEn": "Gates 1, 3, 4 and 5 on Cangbai Road, beside the City Balcony and the Hongyadong Hotel. Level with the street: the easy entrance with luggage.",
+    "amapUrl": "https://surl.amap.com/1U33rDs21f7ch"
+  },
+  {
+    "id": "hongyadong-jiabin-road",
+    "nameEn": "Hongyadong, 1F bottom entrance, Jiabin Road",
+    "nameZh": "洪崖洞（嘉滨路入口，1楼）",
+    "label": "1F Bottom Entrance",
+    "addressZh": "重庆市渝中区嘉滨路",
+    "alternateNames": [
+      "Hongya Dong",
+      "Hongya Cave",
+      "洪崖洞"
+    ],
+    "lat": 29.565306,
+    "lng": 106.575313,
+    "metroLine": null,
+    "metroStation": null,
+    "metroExit": null,
+    "entranceNoteEn": "Gate 7 on the 1st floor and gate 8 on the 2nd, by the waterfall. On public holidays the road is often closed to traffic; go to the top entrance instead.",
+    "amapUrl": "https://surl.amap.com/1TM6eKzYp9az"
+  },
+  {
+    "id": "jiefangbei",
+    "nameEn": "Jiefangbei (Liberation Monument)",
+    "nameZh": "解放碑",
+    "label": null,
+    "addressZh": "重庆市渝中区邹容路133号（人民解放纪念碑）",
+    "alternateNames": [
+      "Liberation Monument",
+      "Jiefangbei CBD"
+    ],
+    "lat": 29.560087,
+    "lng": 106.573343,
+    "metroLine": null,
+    "metroStation": null,
+    "metroExit": null,
+    "entranceNoteEn": "The Liberation Monument stands in a pedestrian square, so cars stop at the streets around it.",
+    "amapUrl": "https://surl.amap.com/1Uxxi5BQ1pf1r"
+  },
+  {
+    "id": "kuixinglou",
+    "nameEn": "Kuixinglou viewing platform (1F = 22F plaza)",
+    "nameZh": "魁星楼（临江门观景平台）",
+    "label": "Linjiangmen sky plaza",
+    "addressZh": "重庆市渝中区临江门大唐广场17号",
+    "alternateNames": [
+      "Kuixing Building",
+      "Kuixing Tower",
+      "魁星楼",
+      "魁星阁"
+    ],
+    "lat": 29.563137,
+    "lng": 106.569924,
+    "metroLine": "2",
+    "metroStation": "Linjiangmen",
+    "metroExit": "2",
+    "entranceNoteEn": "Datang Plaza 17, Linjiangmen (Line 2 Exit 2). The street-level plaza sits 22 floors above the lower road.",
+    "amapUrl": "https://surl.amap.com/3RIq2Kqq4vC"
+  },
+  {
+    "id": "liziba-station",
+    "nameEn": "Liziba Station viewing platform",
+    "nameZh": "李子坝轻轨站（观景平台）",
+    "label": "Viewing platform",
+    "addressZh": "重庆市渝中区李子坝正街",
+    "alternateNames": [
+      "Li Zi Ba",
+      "李子坝"
+    ],
+    "lat": 29.55559,
+    "lng": 106.533676,
+    "metroLine": "2",
+    "metroStation": "Liziba",
+    "metroExit": "1",
+    "entranceNoteEn": "Exit 1, on the ground floor of the station building on Liziba Main Street. The viewing platform is 1–2 minutes away.",
+    "amapUrl": "https://surl.amap.com/1U18Oe4u1s6SY"
+  },
+  {
+    "id": "wulong-furong-cave",
+    "nameEn": "Furong Cave",
+    "nameZh": "芙蓉洞",
+    "label": "Furong Cave",
+    "addressZh": "重庆市武隆区江口镇芙蓉路88号",
+    "alternateNames": [
+      "Furong Cave",
+      "芙蓉洞"
+    ],
+    "lat": 29.222639,
+    "lng": 107.90561,
+    "metroLine": null,
+    "metroStation": null,
+    "metroExit": null,
+    "entranceNoteEn": "Furong Cave's own visitor centre, on the Furong River. A cableway takes you up to the cave.",
+    "amapUrl": "https://surl.amap.com/gyIvKL47c98"
+  },
+  {
+    "id": "wulong-karst-visitor-centre",
+    "nameEn": "Wulong Karst, Xiannüshan visitor centre",
+    "nameZh": "天生三桥游客接待中心",
+    "label": "Visitor centre",
+    "addressZh": "重庆市武隆区仙女山街道银杏大道32号",
+    "alternateNames": [
+      "Wulong Karst",
+      "Wulong Karst National Park",
+      "Three Natural Bridges",
+      "武隆喀斯特",
+      "武隆",
+      "Xiannüshan visitor centre",
+      "仙女山街道游客中心"
+    ],
+    "lat": 29.432019,
+    "lng": 107.800253,
+    "metroLine": null,
+    "metroStation": null,
+    "metroExit": null,
+    "entranceNoteEn": "The Xiannüshan visitor centre: park here and take the park bus from level B2 to the Three Natural Bridges and Longshuixia.",
+    "amapUrl": "https://surl.amap.com/1Gh27yE238gi"
+  }
+]
